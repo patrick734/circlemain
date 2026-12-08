@@ -15,7 +15,7 @@ export const SITE = {
     circles: "0x7A639b5bC6eb77061ada6A7732F6B8fE15785655" as `0x${string}` | "",
     feeVault: "0x3AA9d3c93f586F31FBef9957D92529769482028E" as `0x${string}` | "",
     /** The $CIRCLE token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x60bd42a4a438ce222ee6609871bac8d898fbee82" as `0x${string}` | "",
   },
   /** Block Circles was deployed at. */
   deployBlock: 20055324,
