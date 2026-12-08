@@ -12,13 +12,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    circles: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    circles: "0x7A639b5bC6eb77061ada6A7732F6B8fE15785655" as `0x${string}` | "",
+    feeVault: "0x3AA9d3c93f586F31FBef9957D92529769482028E" as `0x${string}` | "",
     /** The $CIRCLE token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Circles was deployed at. */
-  deployBlock: 0,
+  deployBlock: 20055324,
 
   /** ElyNames on Elysium, for typing wallets as name.ely and showing names next to wallets. */
   elyNames: {
