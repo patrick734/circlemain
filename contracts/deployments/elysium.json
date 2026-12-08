@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 20055324,
+  "owner": "0xF8D335012d84889D15C5EaEB17Bb1E1CD04423De",
+  "treasury": "0xF8D335012d84889D15C5EaEB17Bb1E1CD04423De",
+  "CirclesFeeVault": "0x3AA9d3c93f586F31FBef9957D92529769482028E",
+  "Circles": "0x7A639b5bC6eb77061ada6A7732F6B8fE15785655",
+  "feeBps": 50,
+  "token": ""
+}
